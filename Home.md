@@ -10,6 +10,8 @@ be hassle free, and somehow prevent lack of seeing accidents. After some though
 I settled on designing an iOS navigation app that would balance driving routes
 between safety and speed and warn users of upcoming dangerous portions of road
 so that they could be more alert when in a potentially dangerous situation. 
+## Video Demo:
+[![Video demoing DangerZones the app](https://img.youtube.com/vi/ox-dpN1ny-Y/0.jpg)](https://youtu.be/ox-dpN1ny-Y)
 ## The Data
 In order to make a navigation app that warns of dangerous
 portions of road, I first had to identify the dangerous road sections. And to
@@ -150,7 +152,5 @@ the app. The app is also able to quickly find and process a route that is both
 safe and quick. Lastly, the app actually works for any directions in Stark
 County Ohio, and it is set to be scaled to cover the entire country given a few
 minor tweaks. 
-## Demonstration of the App:
-[![Video demoing DangerZones the app](https://img.youtube.com/vi/ox-dpN1ny-Y/0.jpg)](https://youtu.be/ox-dpN1ny-Y)
 
 
