@@ -150,4 +150,7 @@ the app. The app is also able to quickly find and process a route that is both
 safe and quick. Lastly, the app actually works for any directions in Stark
 County Ohio, and it is set to be scaled to cover the entire country given a few
 minor tweaks. 
+## Demonstration of the App:
+[![Video demoing DangerZones the app](https://img.youtube.com/vi/ox-dpN1ny-Y/0.jpg)](https://youtu.be/ox-dpN1ny-Y)
+
 
