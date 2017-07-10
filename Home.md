@@ -21,7 +21,7 @@ intersections and roads because I grew up there. Specifically I focused on
 Stark County Ohio. 
 
 As it turns out, the Ohio Department of Public Safety puts
-out car crash data on a daily basis. Their website allows you to select the
+out car crash data on a daily basis. Their [website](https://services.dps.ohio.gov/CrashDataExtract/CrashDataExtract.aspx) allows you to select the
 time frame and for what parts of Ohio you want the crash data. The data goes
 back years and it is all available for download. The download comes as a file
 containing 4 text file and a readme. Each of these 4 text files contains
