@@ -6,9 +6,9 @@ people were simply paying better attention to the road and task at hand, they
 could prevent their accident alltogether. For State Farm's Hackday 2017, I
 wanted to devise a way to help prevent people from being involved in this type
 of accident. To do this my hack needed to be easily accessible to most people,
-be hassle free, and somehow prevent lack of seeing accidents. After some though
-I settled on designing an iOS navigation app that would balance driving routes
-between safety and speed and warn users of upcoming dangerous portions of road
+be hassle free, and somehow prevent "lack of seeing" accidents. After some though
+I settled on designing an iOS navigation app that would balance potential routes
+between safety and speed and warn users of upcoming, dangerous portions of road
 so that they could be more alert when in a potentially dangerous situation. 
 ## Video Demo:
 [![Video demoing DangerZones the app](https://img.youtube.com/vi/ox-dpN1ny-Y/0.jpg)](https://youtu.be/ox-dpN1ny-Y)
