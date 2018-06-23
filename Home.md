@@ -11,7 +11,7 @@ I settled on designing an iOS navigation app that would balance potential routes
 between safety and speed and warn users of upcoming, dangerous portions of road
 so that they could be more alert when in a potentially dangerous situation. 
 ## Video Demo:
-[![Video demoing DangerZones the app](http://img.youtube.com/vi/-kW0VsZfs-A/default.jpg)](https://youtu.be/-kW0VsZfs-A)
+[![Video demoing DangerZones the app](http://img.youtube.com/vi/-kW0VsZfs-A/sddefault.jpg)](https://youtu.be/-kW0VsZfs-A)
 ## The Data
 In order to make a navigation app that warns of dangerous
 portions of road, I first had to identify the dangerous road sections. And to
